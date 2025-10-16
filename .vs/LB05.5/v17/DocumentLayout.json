@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Project\\LB05.5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{249FAD73-52CB-418C-9A43-65EAEA55E1FF}|LB05.5\\LB05.5.vcxproj|C:\\Project\\LB05.5\\LB05.5\\lab05.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{249FAD73-52CB-418C-9A43-65EAEA55E1FF}|LB05.5\\LB05.5.vcxproj|solutionrelative:LB05.5\\lab05.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|C:\\Project\\LB05.5\\UnitTest\\UnitTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|solutionrelative:UnitTest\\UnitTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|C:\\Project\\LB05.5\\UnitTest\\pch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|solutionrelative:UnitTest\\pch.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "pch.cpp",
+              "DocumentMoniker": "C:\\Project\\LB05.5\\UnitTest\\pch.cpp",
+              "RelativeDocumentMoniker": "UnitTest\\pch.cpp",
+              "ToolTip": "C:\\Project\\LB05.5\\UnitTest\\pch.cpp",
+              "RelativeToolTip": "UnitTest\\pch.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-16T14:03:51.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest.cpp",
+              "DocumentMoniker": "C:\\Project\\LB05.5\\UnitTest\\UnitTest.cpp",
+              "RelativeDocumentMoniker": "UnitTest\\UnitTest.cpp",
+              "ToolTip": "C:\\Project\\LB05.5\\UnitTest\\UnitTest.cpp",
+              "RelativeToolTip": "UnitTest\\UnitTest.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-16T13:50:57.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab05.5.cpp",
+              "DocumentMoniker": "C:\\Project\\LB05.5\\LB05.5\\lab05.5.cpp",
+              "RelativeDocumentMoniker": "LB05.5\\lab05.5.cpp",
+              "ToolTip": "C:\\Project\\LB05.5\\LB05.5\\lab05.5.cpp",
+              "RelativeToolTip": "LB05.5\\lab05.5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-12T11:26:07.449Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

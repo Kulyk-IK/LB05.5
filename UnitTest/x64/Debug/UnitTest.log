@@ -1,0 +1,4 @@
+﻿  UnitTest.cpp
+C:\Project\LB05.5\LB05.5\lab05.5.cpp(13,1): warning C4717: 'V': recursive on all control paths, function will cause runtime stack overflow
+     Creating library C:\Project\LB05.5\x64\Debug\UnitTest.lib and object C:\Project\LB05.5\x64\Debug\UnitTest.exp
+  UnitTest.vcxproj -> C:\Project\LB05.5\x64\Debug\UnitTest.dll
